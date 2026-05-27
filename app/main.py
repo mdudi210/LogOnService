@@ -12,6 +12,8 @@ from app.middlewares.audit_middleware import AuditMiddleware
 from app.middlewares.rate_limiter import RedisRateLimiterMiddleware
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(_: FastAPI):
     try:
